@@ -18,8 +18,7 @@ from deep_translator import GoogleTranslator, exceptions
 import base64
 
 ################################################ functions ################################################
-#AIzaSyBC8yV7_4RO3paTUgLPQf6WLYIZ7lnqzgw
-genai.configure(api_key="AIzaSyBu2ilS5D1MG84uTVZCKNCzntqjk3Pym0w")
+genai.configure(api_key="YOur_Google_API_Key_Here")
 gemini_pro_vision = genai.GenerativeModel("gemini-1.5-flash")
 gemini_flash = genai.GenerativeModel("gemini-2.0-flash")
 
